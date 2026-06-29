@@ -1,0 +1,46 @@
+body{
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+.navbar{
+    background: blue;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar button{
+    background: white;
+    color: blue;
+    border: none;
+    padding: 10px;
+}
+
+.container{
+    padding: 20px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button{
+    padding: 10px;
+    margin-top: 10px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
+.post{
+    background: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
